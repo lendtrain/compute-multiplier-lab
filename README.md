@@ -23,3 +23,6 @@ These are controlled, small-scale experiments, not evidence about frontier-model
 - [Depth stacking during pretraining](https://arxiv.org/abs/2405.15319)
 
 This initial public release is a research log, not an algorithm or a raw experiment bundle. Reproduction files will be added separately after review.
+
+- [Standalone Wells stacking reproduction](benchmarks/wells-stacking/): clean replay of all 70 fits matched the published reference losses.
+- [Train-only gradient-sketch diagnostic](reports/2026-12-19-centered-gradient-sketch.md): the kernel ran slower, and the candidate did not advance to model training.

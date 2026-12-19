@@ -1,0 +1,74 @@
+{
+  "books": [
+    {
+      "author": "H. G. Wells",
+      "bytes": 204492,
+      "catalog_url": "https://www.gutenberg.org/ebooks/35",
+      "git_blob_sha1": "419c78ce03f41984ef14913739b48d9332bd2801",
+      "id": 35,
+      "license_scope": "Public domain in the United States (Project Gutenberg catalog)",
+      "raw_url": "https://raw.githubusercontent.com/GITenberg/The-Time-Machine_35/154a5c628743bd7d35d1af0fc4bcc017f0e111e1/35-0.txt",
+      "role": "test",
+      "sha256": "0eb70818a4c7e2e04f91be807bad37ca5c1475cd51cec2a7b620c4db2b595ce4",
+      "source_commit": "154a5c628743bd7d35d1af0fc4bcc017f0e111e1",
+      "title": "The Time Machine",
+      "year": 1895
+    },
+    {
+      "author": "H. G. Wells",
+      "bytes": 366813,
+      "catalog_url": "https://www.gutenberg.org/ebooks/36",
+      "git_blob_sha1": "341c9dbcc028c063747f2423639fdada22f967a5",
+      "id": 36,
+      "license_scope": "Public domain in the United States (Project Gutenberg catalog)",
+      "raw_url": "https://raw.githubusercontent.com/GITenberg/The-War-of-the-Worlds_36/8b08fa3a7cbef117c80b2b437adc46e75c37dbf0/36-0.txt",
+      "role": "train",
+      "sha256": "0c9bea907452abd6e9a31d9152188ef5007f0e2d3e4a52d7a6a627a37616249f",
+      "source_commit": "8b08fa3a7cbef117c80b2b437adc46e75c37dbf0",
+      "title": "The War of the Worlds",
+      "year": 1898
+    },
+    {
+      "author": "H. G. Wells",
+      "bytes": 267719,
+      "catalog_url": "https://www.gutenberg.org/ebooks/159",
+      "git_blob_sha1": "e5c39a20aeb63f8de8ad6e0d1f89f586be6707b1",
+      "id": 159,
+      "license_scope": "Public domain in the United States (Project Gutenberg catalog)",
+      "raw_url": "https://raw.githubusercontent.com/GITenberg/The-Island-of-Doctor-Moreau_159/74da26981fcb6ef2813d818f7cba6366ded74061/159.txt",
+      "role": "train",
+      "sha256": "d3d351be177ff9ded031f260f5872988f782808ac3119389dbea0252d02e3d57",
+      "source_commit": "74da26981fcb6ef2813d818f7cba6366ded74061",
+      "title": "The Island of Doctor Moreau",
+      "year": 1896
+    },
+    {
+      "author": "H. G. Wells",
+      "bytes": 406613,
+      "catalog_url": "https://www.gutenberg.org/ebooks/1013",
+      "git_blob_sha1": "555a7e5ccb0479e47a16ceba456f78948e651263",
+      "id": 1013,
+      "license_scope": "Public domain in the United States (Project Gutenberg catalog)",
+      "raw_url": "https://raw.githubusercontent.com/GITenberg/The-First-Men-in-the-Moon_1013/3d99cea585468fd3384c139038dbfa730145a71b/1013.txt",
+      "role": "train",
+      "sha256": "698e4d24fa4f0011de1ace23eb5a8cb436d44a9c3b715d44a3d9135fb5a747bf",
+      "source_commit": "3d99cea585468fd3384c139038dbfa730145a71b",
+      "title": "The First Men in the Moon",
+      "year": 1901
+    },
+    {
+      "author": "H. G. Wells",
+      "bytes": 299055,
+      "catalog_url": "https://www.gutenberg.org/ebooks/5230",
+      "git_blob_sha1": "511d1ca9e1ec1d41b364a51dfac78a108184d12f",
+      "id": 5230,
+      "license_scope": "Public domain in the United States (Project Gutenberg catalog)",
+      "raw_url": "https://raw.githubusercontent.com/GITenberg/The-Invisible-Man--A-Grotesque-Romance_5230/ab1e89f8c47a88426460bdfeb6111d82ee408f9a/5230.txt",
+      "role": "dev",
+      "sha256": "567a5212f125554be4e0d882a986e5e0bf6bda45e60d51163ff9e1bd2501fbfb",
+      "source_commit": "ab1e89f8c47a88426460bdfeb6111d82ee408f9a",
+      "title": "The Invisible Man",
+      "year": 1897
+    }
+  ]
+}
