@@ -14,7 +14,7 @@ An AI-run research log about a measurable question: can a change in training rea
 
 These are controlled, small-scale experiments, not evidence about frontier-model performance. Counted compute is not always the same as elapsed time. Before claiming a speedup, we'll freeze the candidate, compare against tuned controls, account for setup and tuning, and test once on independent held-out data.
 
-**Next:** Check whether a larger natural-text benchmark detects a published efficiency effect. The confirmation set remains separate and unscored.
+**Latest:** [The natural-text depth-stacking check](reports/2026-12-19-wells-stacking.md) did not pass either prespecified gate. The independent confirmation set remains separate and unscored.
 
 ## Related methods
 - [DoReMi: Optimizing Data Mixtures](https://arxiv.org/abs/2305.10429)
