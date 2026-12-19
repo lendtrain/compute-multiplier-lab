@@ -34,3 +34,5 @@ This initial public release is a research log, not an algorithm or a raw experim
 - [Fixed-length tokenization preflight](reports/2026-12-19-length-locked-tokenization.md): the alternatives reached too few training targets to advance.
 
 - [Residual initialization preflight](reports/2026-12-19-residual-initialization.md): fixed-setting conditioning improved, but stronger tuned controls made the result inconclusive.
+
+- [Causal half-window screen](reports/2026-12-19-causal-half-window.md): faster than the full batch, but substantially noisier than a smaller dense batch at matched time.
