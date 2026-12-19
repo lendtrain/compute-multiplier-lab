@@ -28,3 +28,5 @@ This initial public release is a research log, not an algorithm or a raw experim
 - [Train-only gradient-sketch diagnostic](reports/2026-12-19-centered-gradient-sketch.md): the kernel ran slower, and the candidate did not advance to model training.
 
 - [Muon positive control](reports/2026-12-19-muon-positive-control.md): a source-sized, single-seed run detected the published direction. This is a calibration, not a new algorithm.
+
+- [Attention preflight and optimizer development controls](reports/2026-12-19-attention-update-and-optimizer-controls.md): the proposed telemetry missed its CPU gate, and the optimizer sweep is development-only.
