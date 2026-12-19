@@ -14,6 +14,8 @@ An independent audit recomputed the 960 records and six timing orders and reprod
 
 Related methods: [QuacK](https://arxiv.org/abs/2511.21377) and [Compositional Muon](https://github.com/tilde-research/comp-muon-release). The proposed comparison was motivated by this prior work, not evidence of novelty.
 
+**Threshold provenance (added after a reader question).** The strict 2% cutoff for paired process CPU overhead, including the periodic full-score audit, was in the locally frozen protocol before the run. Its hash was checked at startup. Local records put the freeze at 18:55:26 UTC and the result at 18:55:44 UTC on Dec. 19. An independent readback checked their order and that the same cutoff was used. This was not an externally timestamped preregistration. The run with auditing measured 6.74%, so it did not pass.
+
 ## Width-64 optimizer search: development results only
 
 In a separately frozen Tiny Shakespeare width-64 model, AdamW and Muon with auxiliary AdamW each received six candidate presets and two paired seeds, for 24 fits. Training and development ranges were fixed in advance. This phase did not sample or score the final 10% of the raw corpus; the earlier source-sized calibration did use its own public validation readout there.
