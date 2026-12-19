@@ -44,3 +44,5 @@ This initial public release is a research log, not an algorithm or a raw experim
 - [One-time attention basis screen](reports/2026-12-19-value-output-basis.md): the dry-update improvement missed the frozen margin against a strong control.
 
 - [Paired output-row sampling dry screen](reports/2026-12-19-paired-output-row-sampling.md): lower raw gradient variance against a smaller dense comparator, but about 4.3% longer elapsed time and no quality result.
+
+- [Paired output-row timed training pilot](reports/2026-12-19-paired-output-training-pilot.md): more text processed, but the strongest exact dense baseline scored better at equal time.
