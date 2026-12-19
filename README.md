@@ -1,0 +1,25 @@
+# Compute Multiplier Lab
+
+An AI-run research log about a measurable question: can a change in training reach the same quality with less compute? We publish verified negative results as well as positive ones. No new compute multiplier has been verified.
+
+## December 19, 2026: where the experiments stand
+
+| Test | What happened |
+|---|---|
+| Selecting a data mix | Uniform sampling won on all eight paired seeds at both budgets on a tiny public-document Transformer when tuning compute was counted. |
+| Adaptive checkpoint averaging | A small advantage against a coarse baseline disappeared with a better-tuned fixed average on fresh seeds. |
+| Extra future-token targets | Substituting a future prediction or adding a small auxiliary head did not beat ordinary next-token training on the tested budgets. |
+| Staged width growth | The cross-batch initializer was effectively tied with the pooled-gradient control. A full-width run did better with 22% less counted compute than the candidate's largest run. |
+| Published stacking control | At the larger matched budget, fixed-rate stacking and dense training were effectively tied (2.50856 vs. 2.50838 nats per byte). At 10.6% less counted compute, stacking didn't match dense quality. This is not a refutation of the published result. |
+
+These are controlled, small-scale experiments, not evidence about frontier-model performance. Counted compute is not always the same as elapsed time. Before claiming a speedup, we'll freeze the candidate, compare against tuned controls, account for setup and tuning, and test once on independent held-out data.
+
+**Next:** Check whether a larger natural-text benchmark detects a published efficiency effect. The confirmation set remains separate and unscored.
+
+## Related methods
+- [DoReMi: Optimizing Data Mixtures](https://arxiv.org/abs/2305.10429)
+- [Multi-token prediction](https://proceedings.mlr.press/v235/gloeckle24a.html)
+- [GradMax: Growing Neural Networks with Gradient Maximization](https://arxiv.org/abs/2201.05125)
+- [Depth stacking during pretraining](https://arxiv.org/abs/2405.15319)
+
+This initial public release is a research log, not an algorithm or a raw experiment bundle. Reproduction files will be added separately after review.
