@@ -36,3 +36,5 @@ This initial public release is a research log, not an algorithm or a raw experim
 - [Residual initialization preflight](reports/2026-12-19-residual-initialization.md): fixed-setting conditioning improved, but stronger tuned controls made the result inconclusive.
 
 - [Causal half-window screen](reports/2026-12-19-causal-half-window.md): faster than the full batch, but substantially noisier than a smaller dense batch at matched time.
+
+- [Raw-text prefix reuse screen](reports/2026-12-19-natural-prefix-reuse.md): no eligible prefixes in actual batches; an unrestricted grouping oracle saved under 0.012% of modeled core work.
