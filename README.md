@@ -40,3 +40,5 @@ This initial public release is a research log, not an algorithm or a raw experim
 - [Raw-text prefix reuse screen](reports/2026-12-19-natural-prefix-reuse.md): no eligible prefixes in actual batches; an unrestricted grouping oracle saved under 0.012% of modeled core work.
 
 - [Context allocation and rare-token output screens](reports/2026-12-19-context-allocation-and-output-head.md): the context selector missed coverage gates, and a strong output head left little theoretical tail work to cut.
+
+- [One-time attention basis screen](reports/2026-12-19-value-output-basis.md): the dry-update improvement missed the frozen margin against a strong control.
