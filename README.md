@@ -46,3 +46,5 @@ This initial public release is a research log, not an algorithm or a raw experim
 - [Paired output-row sampling dry screen](reports/2026-12-19-paired-output-row-sampling.md): lower raw gradient variance against a smaller dense comparator, but about 4.3% longer elapsed time and no quality result.
 
 - [Paired output-row timed training pilot](reports/2026-12-19-paired-output-training-pilot.md): more text processed, but the strongest exact dense baseline scored better at equal time.
+
+- [Exact zero-tile screen on a trained model](reports/2026-12-19-trained-zero-activation-tiles.md): strong individual sparsity did not translate into enough jointly inactive channels to advance.
