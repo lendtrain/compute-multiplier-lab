@@ -30,3 +30,5 @@ This initial public release is a research log, not an algorithm or a raw experim
 - [Muon positive control](reports/2026-12-19-muon-positive-control.md): a source-sized, single-seed run detected the published direction. This is a calibration, not a new algorithm.
 
 - [Attention preflight and optimizer development controls](reports/2026-12-19-attention-update-and-optimizer-controls.md): the proposed telemetry missed its CPU gate, and the optimizer sweep is development-only.
+
+- [Fixed-length tokenization preflight](reports/2026-12-19-length-locked-tokenization.md): the alternatives reached too few training targets to advance.
