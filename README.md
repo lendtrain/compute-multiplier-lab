@@ -32,3 +32,5 @@ This initial public release is a research log, not an algorithm or a raw experim
 - [Attention preflight and optimizer development controls](reports/2026-12-19-attention-update-and-optimizer-controls.md): the proposed telemetry missed its CPU gate, and the optimizer sweep is development-only.
 
 - [Fixed-length tokenization preflight](reports/2026-12-19-length-locked-tokenization.md): the alternatives reached too few training targets to advance.
+
+- [Residual initialization preflight](reports/2026-12-19-residual-initialization.md): fixed-setting conditioning improved, but stronger tuned controls made the result inconclusive.
