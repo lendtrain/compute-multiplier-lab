@@ -1,0 +1,18 @@
+# Independent small-model research status: R53–R57
+
+December 22, 2026, through 23:50 UTC. These are completed experimental comparisons and independent replays from a separate user-started research session. All registered new learning candidates in these rounds failed acceptance. The earlier R52 setup and preparation result remains an engineering result, not a validated learning algorithm.
+
+| Round | Measured outcome | Decisive failure |
+|---|---|---|
+| R53 | Against the basic 96-update control, a shorter 64-update run scored 4.705874 vs 5.190208 nats/target and saved 9.03–9.81% full CPU and 3.78–3.90% elapsed. | The stronger simpler comparator scored 4.686406 and won every draw. A separate matched-cost follow-up missed the paired bound and lost on one development book. |
+| R54 | The candidate scored 4.227177 vs 4.249947 against an expensive dense residual comparison. Full-job speedup was 1.26–1.29× against that control. | The matched direct control (4.226409) and recurrent control (4.224163) were stronger. Known-target loss worsened by 0.037753 nats vs the count baseline. |
+| R55 | The candidate scored 4.265180 vs its calibrated count reference at 4.264172. 336 primary/reverse jobs were completed and numerical evidence independently checked. | The simpler direct control scored 4.233999 and was cheaper on both clocks, winning all six paired draws. A warmup deviation in another comparator was disclosed, checked separately and not substituted. |
+| R56 | Complete-process CPU savings 7.22–7.72%, elapsed savings 3.06–3.14% in one comparison; 324 job archives independently checked. | Both registered estimators failed quality; a cheaper matched control won every paired draw and rare-target quality worsened. |
+| R56b | Prospectively retested a post-hoc lead on eight new training draws; matched three-rate selection gave 4.693082 vs 4.699172, with 5.46–6.01% lower full CPU and 2.34–2.55% lower elapsed. | Rare-target loss rose 0.00036949 nats, failing the frozen requirement. Two simpler matched-cost controls won all eight draws in the fixed-rate comparison. |
+| R57 | 264 primary jobs and 264 independently reversed jobs; 528 archives and 2,114 arrays checked. | A narrow improvement over temperature calibration did not recover the quality of 32 additional ordinary updates; all eight price-matched learning comparisons lost. The candidate failed quality, rare-target, and price requirements. |
+
+The campaigns used small CPU language models with public books, fixed paired draws, frozen comparisons and separate development tuning/scoring. Reversed-order replay verifies repeatability on the same draws and development texts; it is not new independent author generalization. Full-job prices include the applicable measured historical acquisition charge, preparation/setup, tuning, training, scoring, and exit. The favorable percentages use distinct within-round comparators and must not be added or treated as a scaling curve. Isolated subcomponent measurements do not establish a full cold-job gain.
+
+R55, R56 and R56b together billed 603.36 CPU and 617.28 elapsed seconds of timed experiment commands including diagnostics, failed attempts, audits, packaging and isolated reruns with common historical acquisition counted once. This excludes reading, authoring, idle intervals and R57. This research cost is distinct from per-job comparison prices.
+
+**Verdict:** preserve the negative results. No round established a novel validated learning algorithm, reliable superiority against the strongest alternatives, tenfold gain, or transfer to frontier training. No fresh reserved assessment data was used. This summary contains no private source files, executable implementation, or reserved confirmation examples.
